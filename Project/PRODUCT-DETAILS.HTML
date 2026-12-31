@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | VORIQUE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .product-detail-panel {
+            display: none;
+        }
+
+        /* Default view when no product hash is in the URL */
+        body:not(:has(.product-detail-panel:target)) #headphones {
+            display: block;
+        }
+
+        .product-detail-panel:target {
+            display: block;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 32px;
+            align-items: start;
+        }
+
+        .gallery-wrapper img {
+            width: 100%;
+            max-height: 420px;
+            object-fit: cover;
+            border-radius: 10px;
+            background: #ffffff;
+        }
+
+        .price-original {
+            margin-left: 10px;
+            color: #64748b;
+            text-decoration: line-through;
+            font-size: 16px;
+        }
+
+        .details-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 768px) {
+            .details-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-main">
+        <a href="index.html" class="logo">VORIQUE.</a>
+        <a href="cart.html" class="btn btn-primary">Cart</a>
+    </div>
+</header>
+
+<main class="container section">
+    <p style="margin-bottom: 20px;"><a href="products.html">&larr; Back to All Products</a></p>
+
+    <!-- Electronics -->
+    <section id="headphones" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800" alt="Wireless Headphones">
+            </div>
+            <div class="details-info">
+                <h1>Wireless Headphones</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;5,499</span>
+                    <span class="price-original">&#8377;9,990</span>
+                </div>
+                <p>Wireless headphones with deep bass, clear vocals, and cushioned ear cups for long sessions.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="smartwatch" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Smart Watch">
+            </div>
+            <div class="details-info">
+                <h1>Smart Watch</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;2,999</span>
+                    <span class="price-original">&#8377;4,999</span>
+                </div>
+                <p>Fitness tracking, call notifications, and multi-day battery life in a sleek daily-wear dial.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="speaker" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS8aEmrmfpBP5CcTepcA6ooARYconUzsqEGsbDzAbzcmmVdo-mC-RjGZKRNdW0eYzbaK4JztZJ1MBerCA_gWIcVbMkN2Gssmh1xtLQF_FyqOKi_kxl4YCsVhpnO1DX-gDeRz6h5s54eWA&usqp=CAc" alt="Bluetooth Speaker">
+            </div>
+            <div class="details-info">
+                <h1>Bluetooth Speaker</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;1,499</span>
+                    <span class="price-original">&#8377;2,499</span>
+                </div>
+                <p>Compact portable speaker with punchy audio output for rooms, desks, and outdoor hangouts.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="smartphone" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800" alt="Smartphone">
+            </div>
+            <div class="details-info">
+                <h1>Smartphone</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;14,999</span>
+                    <span class="price-original">&#8377;18,999</span>
+                </div>
+                <p>Smooth display, capable camera system, and all-day battery for work and entertainment.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fashion -->
+    <section id="tshirt" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800" alt="Classic T-Shirt">
+            </div>
+            <div class="details-info">
+                <h1>Classic T-Shirt</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;599</span>
+                    <span class="price-original">&#8377;999</span>
+                </div>
+                <p>Breathable cotton everyday tee with a clean fit that holds its shape after washes.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jeans" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=800" alt="Blue Jeans">
+            </div>
+            <div class="details-info">
+                <h1>Blue Jeans</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;1,299</span>
+                    <span class="price-original">&#8377;2,199</span>
+                </div>
+                <p>Classic indigo denim with comfortable stretch for all-day movement.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shoes" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Running Shoes">
+            </div>
+            <div class="details-info">
+                <h1>Running Shoes</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;1,999</span>
+                    <span class="price-original">&#8377;3,499</span>
+                </div>
+                <p>Lightweight cushioned sole and grippy outsole built for daily runs and walks.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bag" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800" alt="Fashion Bag">
+            </div>
+            <div class="details-info">
+                <h1>Fashion Bag</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;899</span>
+                    <span class="price-original">&#8377;1,599</span>
+                </div>
+                <p>Structured everyday bag with practical compartments for essentials.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home & Kitchen -->
+    <section id="chair" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800" alt="Modern Chair">
+            </div>
+            <div class="details-info">
+                <h1>Modern Chair</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;2,499</span>
+                    <span class="price-original">&#8377;3,999</span>
+                </div>
+                <p>Minimalist seating designed for living rooms, study corners, and compact apartments.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lamp" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=800" alt="Table Lamp">
+            </div>
+            <div class="details-info">
+                <h1>Table Lamp</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;799</span>
+                    <span class="price-original">&#8377;1,299</span>
+                </div>
+                <p>Warm ambient lighting for bedside tables, desks, and evening reading.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="decor" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800" alt="Home Decor">
+            </div>
+            <div class="details-info">
+                <h1>Home Decor</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;999</span>
+                    <span class="price-original">&#8377;1,699</span>
+                </div>
+                <p>Accent decor pieces to add character to shelves, consoles, and entryways.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kitchen" class="product-detail-panel">
+        <div class="details-grid">
+            <div class="gallery-wrapper">
+                <img src="https://images.unsplash.com/photo-1495546968767-f0573cca821e?w=800" alt="Kitchen Set">
+            </div>
+            <div class="details-info">
+                <h1>Kitchen Set</h1>
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                <div class="product-price">
+                    <span class="price-current">&#8377;1,499</span>
+                    <span class="price-original">&#8377;2,499</span>
+                </div>
+                <p>Everyday prep and serving essentials built for easy cleaning and durability.</p>
+                <div class="details-actions">
+                    <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+                    <a href="checkout.html" class="btn btn-dark">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <h2>VORIQUE.</h2>
+        <p>&copy; 2026 VORIQUE. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

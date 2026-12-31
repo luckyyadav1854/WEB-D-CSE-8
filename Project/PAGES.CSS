@@ -1,0 +1,128 @@
+.section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.gallery-wrapper img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.details-info h1 {
+    margin-bottom: 15px;
+}
+
+.details-info p {
+    margin: 15px 0;
+}
+
+.product-price {
+    margin: 15px 0;
+}
+
+.price-current {
+    font-size: 25px;
+    font-weight: bold;
+    color: #f97316;
+}
+
+.price-original {
+    margin-left: 10px;
+    text-decoration: line-through;
+    color: gray;
+}
+
+.stars {
+    color: orange;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.cart-table-wrapper,
+.summary-card,
+.form-card,
+.section-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.summary-total {
+    font-weight: bold;
+    border-top: 2px solid #ddd;
+    padding-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    background: #f1f5f9;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat-card h2 {
+    color: #f97316;
+}
